@@ -74,20 +74,9 @@ I also enjoy working with AI/ML, LLMs and AI agents, solving Data Structures & A
 
 > "Great software isn't built in a day. It's built through curiosity, consistency, and countless iterations."
 
----
 
-## 📈 GitHub Contribution Graph
 
-<div align="center">
 
-<!-- Self-hosted SVG generated from GitHub's contribution calendar by GitHub Actions. -->
-<img src="https://raw.githubusercontent.com/CharudattaLende/CharudattaLende/main/assets/contribution-graph.svg" width="100%" alt="Charudatta's GitHub contribution line graph" />
-
-<p><sub>Automatically refreshed daily from real GitHub contribution data.</sub></p>
-
-</div>
-
----
 
 <div align="center">
 
